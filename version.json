@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "sha256": "6101fbbf78c0ac96aefe913005689a2ef639d50448a0014c28b3e558da9e9b11",
-  "size": 529964,
-  "news": "A light look for bright sun, phone settings, timers and units in search, and message buttons for contacts."
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "sha256": "fbfc22def91b006ae9d33c6e6b42d7de6f87e7fc8adee75250a010bea9ebf6ad",
+  "size": 554968,
+  "news": "Search by voice, see your recent searches, type torch for the light, and an easier first setup."
 }
