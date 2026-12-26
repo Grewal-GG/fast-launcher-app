@@ -8,12 +8,15 @@ It uses the internet to check this page for a new version, and for nothing else 
 - Two extras are off until you turn them on in settings. **Contacts in search** reads your contacts, which stay on
   your phone. **Google suggestions** sends what you type in search to Google.
 
-**[Download version 1.2.0](https://github.com/Grewal-GG/fast-launcher-app/raw/main/fast-launcher.apk)**
+**[Download version 1.3.0](https://github.com/Grewal-GG/fast-launcher-app/raw/main/fast-launcher.apk)**
 
 1. Open the link on your phone, then open the downloaded file. Android may ask you to allow installs from your browser.
 2. Open Fast Launcher, tap the search bar, then the settings icon, then "Use as my home screen".
 
-When a new version is out, a line appears under the date on your home screen. Tap it, then open the downloaded
-file. Your layout stays. (Version 1.0.0 cannot check by itself: install the newer version from here once.)
+When a new version is out, a line appears under the date on your home screen. Tap it and follow
+the steps. The first time, your phone asks you to allow Fast Launcher to install updates. Your layout stays.
+
+Versions 1.1 and 1.2 download the update with your browser: open the downloaded file. Version 1.0 cannot check by
+itself, so install the newer version from this page once.
 
 This page holds only the app file. It has no source code and no link to anyone's home network.
