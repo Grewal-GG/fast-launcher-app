@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.0",
-  "sha256": "867622ea65ee6ead2680dc89d72923914cce10aafd37ad39efd07e1017079ec6",
-  "size": 593939,
-  "news": "A calmer look with large letters, a search bar that glides, folders that open from their icon, and letters to jump through your apps."
+  "versionCode": 10,
+  "versionName": "1.8.0",
+  "sha256": "2491d2f5d57c090acdd68213c9bbfb8585e0a5ba8e3c4402ec7b8c5a04ebbdac",
+  "size": 606283,
+  "news": "See your screen time and how it compares with yesterday, and the alarm on Home now shows only real alarms."
 }
