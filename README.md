@@ -12,7 +12,7 @@ It uses the internet to check this page for a new version, and for nothing else 
 - Two extras are off until you turn them on in settings. **Contacts in search** reads your contacts, which stay on
   your phone. **Google suggestions** sends what you type in search to Google.
 
-**[Download version 1.6.0](https://github.com/Grewal-GG/fast-launcher-app/raw/main/fast-launcher.apk)**
+**[Download version 1.7.0](https://github.com/Grewal-GG/fast-launcher-app/raw/main/fast-launcher.apk)**
 
 1. Open the link on your phone, then open the downloaded file. Android may ask you to allow installs from your browser.
 2. Open Fast Launcher, tap the search bar, then the settings icon, then "Use as my home screen".

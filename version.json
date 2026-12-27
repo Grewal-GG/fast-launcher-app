@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
-  "sha256": "7af0e52158835001be162258a94894c0ab575dd5cf368380433a6097671f68d9",
-  "size": 581651,
-  "news": "Safer and steadier, search in Punjabi and Hindi, your own names for apps, next alarm on Home, and easy uninstall."
+  "versionCode": 9,
+  "versionName": "1.7.0",
+  "sha256": "867622ea65ee6ead2680dc89d72923914cce10aafd37ad39efd07e1017079ec6",
+  "size": 593939,
+  "news": "A calmer look with large letters, a search bar that glides, folders that open from their icon, and letters to jump through your apps."
 }
