@@ -7,11 +7,12 @@ It uses the internet to check this page for a new version, and for nothing else 
 - Search also knows `timer 10`, `alarm 5:30`, `5 acre in hectare`, `torch`, and phone settings such as `wifi`.
 - Tap the microphone to search Google by voice. Your phone's own speech app does the listening.
 - Your last searches stay on your phone. Clear them or turn them off in settings.
-- Hold an app for its shortcuts. Drag one app onto another to make a folder.
+- Punjabi and Hindi words work too: `ਕੈਮਰਾ` or `कैमरा` finds Camera.
+- Hold an app for its shortcuts, to give it your own name, or to uninstall it. Drag one app onto another to make a folder.
 - Two extras are off until you turn them on in settings. **Contacts in search** reads your contacts, which stay on
   your phone. **Google suggestions** sends what you type in search to Google.
 
-**[Download version 1.5.0](https://github.com/Grewal-GG/fast-launcher-app/raw/main/fast-launcher.apk)**
+**[Download version 1.6.0](https://github.com/Grewal-GG/fast-launcher-app/raw/main/fast-launcher.apk)**
 
 1. Open the link on your phone, then open the downloaded file. Android may ask you to allow installs from your browser.
 2. Open Fast Launcher, tap the search bar, then the settings icon, then "Use as my home screen".

@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
-  "sha256": "fbfc22def91b006ae9d33c6e6b42d7de6f87e7fc8adee75250a010bea9ebf6ad",
-  "size": 554968,
-  "news": "Search by voice, see your recent searches, type torch for the light, and an easier first setup."
+  "versionCode": 8,
+  "versionName": "1.6.0",
+  "sha256": "7af0e52158835001be162258a94894c0ab575dd5cf368380433a6097671f68d9",
+  "size": 581651,
+  "news": "Safer and steadier, search in Punjabi and Hindi, your own names for apps, next alarm on Home, and easy uninstall."
 }
